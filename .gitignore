@@ -1,0 +1,14 @@
+# Environment files
+.env
+
+# Node dependencies
+node_modules/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Backup files
+*.bak
